@@ -191,6 +191,13 @@ main { padding-top: 20px; }
 .mv-price s { color:var(--muted); }
 .mv-pct { display:block; font-size:.78rem; font-weight:700; }
 .faq .moves { margin-top:10px; }
+.buy { margin:18px 0 6px; padding:12px 16px; border-radius:10px; border:2px solid var(--line); background:var(--card); }
+.buy p { margin:4px 0 0; font-size:.92rem; }
+.buy-head b { font-size:1.15rem; }
+.buy-good { border-color:var(--ok); } .buy-good b { color:var(--ok); }
+.buy-wait { border-color:#b91c1c; } .buy-wait b { color:#b91c1c; }
+table.sum td:last-child { font-size:.85rem; color:var(--muted); }
+.faq.qa { margin-top:10px; }
 .faq { margin-top:32px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:.88rem; color:var(--muted); }
 .faq summary { cursor:pointer; color:var(--fg); font-weight:600; }
 @media (max-width: 640px) {
