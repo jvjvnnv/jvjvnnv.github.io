@@ -175,6 +175,22 @@ main { padding-top: 20px; }
 .sibling-cats a, .sibling-cats span { font-size:.88rem; padding:2px 12px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--fg); text-decoration:none; }
 .sibling-cats span { background:var(--accent); border-color:var(--accent); color:#fff; }
 .sibling-cats a:hover { border-color:var(--accent); color:var(--accent); }
+.down-link { margin:18px 0 0; text-align:center; }
+.mv-jump { font-size:.9rem; }
+.down-link a { display:inline-block; padding:10px 20px; border:2px solid var(--accent); border-radius:999px; font-weight:700; text-decoration:none; background:var(--card); }
+.mv-sum { display:flex; flex-wrap:wrap; gap:8px 18px; margin:12px 0 16px; font-size:.95rem; }
+.mv-sum .dn b, .moves .dn { color:var(--ok); }
+.mv-sum .up b, .moves .up { color:#b91c1c; }
+.moves { list-style:none; padding:0; margin:0; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+.moves li { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 14px; border-bottom:1px solid var(--line); }
+.moves li:last-child { border-bottom:none; }
+.moves a { text-decoration:none; color:var(--fg); min-width:0; }
+.mv-name { display:block; font-weight:600; }
+.mv-cat { display:block; font-size:.78rem; color:var(--muted); }
+.mv-price { white-space:nowrap; text-align:right; font-size:.92rem; }
+.mv-price s { color:var(--muted); }
+.mv-pct { display:block; font-size:.78rem; font-weight:700; }
+.faq .moves { margin-top:10px; }
 .faq { margin-top:32px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:.88rem; color:var(--muted); }
 .faq summary { cursor:pointer; color:var(--fg); font-weight:600; }
 @media (max-width: 640px) {
